@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="EPG Service" generator-info-url="" source-info-name="nova.gr/kolla.tv/tvpassport.com/sportklub.rs/tvarenasport.com/tvguide.com" date="20261211055353 +0000">
+<tv generator-info-name="EPG Service" generator-info-url="" source-info-name="nova.gr/kolla.tv/tvpassport.com/sportklub.rs/tvarenasport.com/tvguide.com" date="20261211055409 +0000">
   <channel id="espn.us">
     <display-name lang="en">ESPN</display-name>
     <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s10179_h15_aa.png" />
@@ -65227,11 +65227,18 @@
     <category lang="en">Snimak</category>
     <previously-shown />
   </programme>
-  <programme start="20261211173000 +0100" stop="20261211200000 +0100" channel="arenasport1.hr">
-    <title lang="en">TBD - TBD</title>
+  <programme start="20261211173000 +0100" stop="20261211180000 +0100" channel="arenasport1.hr">
+    <title lang="en">Arena rukomet specijal: Xavi Pascual</title>
     <desc lang="en">Rukomet</desc>
     <category lang="en">Rukomet</category>
-    <category lang="en">EHF EURO Ž</category>
+    <category lang="en">Snimak</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261211180000 +0100" stop="20261211200000 +0100" channel="arenasport1.hr">
+    <title lang="en">Nemačka - Poljska</title>
+    <desc lang="en">Rukomet</desc>
+    <category lang="en">Rukomet</category>
+    <category lang="en">EVROPSKO PRVENSTVO (Ž)</category>
     <category lang="en">Uživo</category>
   </programme>
   <programme start="20261211200000 +0100" stop="20261211203000 +0100" channel="arenasport1.hr">
@@ -65950,11 +65957,6 @@
   </programme>
   <programme start="20261211230000 +0100" stop="20261211230000 +0100" channel="arenasport4.hr">
     <title lang="en">Jagiellonia - Crystal Palace</title>
-    <desc lang="en">Fudbal</desc>
-    <category lang="en">Fudbal</category>
-    <category lang="en">UEFA LIGA EVROPE</category>
-    <category lang="en">Snimak</category>
-    <previously-shown />
   </programme>
   <programme start="20261212010000 +0100" stop="20261212030000 +0100" channel="arenasport4.hr">
     <title lang="en">Borussia Dortmund - Inter</title>
@@ -66617,19 +66619,19 @@
     <category lang="en">Snimak</category>
     <previously-shown />
   </programme>
-  <programme start="20261211200000 +0100" stop="20261211214500 +0100" channel="arenasport7.hr">
-    <title lang="en">TBD - TBD</title>
+  <programme start="20261211200000 +0100" stop="20261211203000 +0100" channel="arenasport7.hr">
+    <title lang="en">Arena rukomet specijal: Xavi Pascual</title>
     <desc lang="en">Rukomet</desc>
     <category lang="en">Rukomet</category>
-    <category lang="en">EHF EURO Ž</category>
-    <category lang="en">Uživo</category>
-  </programme>
-  <programme start="20261211214500 +0100" stop="20261211221500 +0100" channel="arenasport7.hr">
-    <title lang="en">Oni žive za fudbal ep. 258</title>
-    <desc lang="en">Fudbal</desc>
-    <category lang="en">Fudbal</category>
     <category lang="en">Snimak</category>
     <previously-shown />
+  </programme>
+  <programme start="20261211203000 +0100" stop="20261211221500 +0100" channel="arenasport7.hr">
+    <title lang="en">Holandija - Francuska</title>
+    <desc lang="en">Rukomet</desc>
+    <category lang="en">Rukomet</category>
+    <category lang="en">EVROPSKO PRVENSTVO (Ž)</category>
+    <category lang="en">Uživo</category>
   </programme>
   <programme start="20261211221500 +0100" stop="20261211230000 +0100" channel="arenasport7.hr">
     <title lang="en">SPORT BROTHERS LEAGUE S04E12</title>
@@ -67467,11 +67469,18 @@
     <category lang="bs">Snimak</category>
     <previously-shown />
   </programme>
-  <programme start="20261211173000 +0100" stop="20261211200000 +0100" channel="arenasport1.ba">
-    <title lang="bs">TBD - TBD</title>
+  <programme start="20261211173000 +0100" stop="20261211180000 +0100" channel="arenasport1.ba">
+    <title lang="bs">Arena rukomet specijal: Xavi Pascual</title>
     <desc lang="bs">Rukomet</desc>
     <category lang="bs">Rukomet</category>
-    <category lang="bs">EHF EURO Ž</category>
+    <category lang="bs">Snimak</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261211180000 +0100" stop="20261211200000 +0100" channel="arenasport1.ba">
+    <title lang="bs">Nemačka - Poljska</title>
+    <desc lang="bs">Rukomet</desc>
+    <category lang="bs">Rukomet</category>
+    <category lang="bs">EVROPSKO PRVENSTVO (Ž)</category>
     <category lang="bs">Uživo</category>
   </programme>
   <programme start="20261211200000 +0100" stop="20261211203000 +0100" channel="arenasport1.ba">
